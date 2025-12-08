@@ -13,14 +13,14 @@ const Footer = () => {
           <Image
             src="/image/Link.svg"
             alt="Google Play"
-            width={150}
-            height={50}
+            width={140}
+            height={48}
             className="cursor-pointer"
           /> 
           <Image
             src="/image/Link (1).svg"
             alt="App Store"
-            width={150}
+            width={144}
             height={50}
             className="cursor-pointer"
           />
