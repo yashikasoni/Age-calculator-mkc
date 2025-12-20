@@ -1,5 +1,4 @@
 import Banner from "@/components/Banner/banner";
-import Calculator from "@/components/Calculator/calculator";
 import Faqs from "@/components/FAQs/faqs";
 import Footer from "@/components/Footer/footer";
 import Header from "@/components/Navbar/navbar";
@@ -11,7 +10,6 @@ export default function Home() {
     <div>
       <Header />
       <Banner />
-      <Calculator/>
       <NDA />
       <Faqs/>
       <Footer />
